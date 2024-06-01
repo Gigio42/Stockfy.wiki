@@ -2,7 +2,8 @@
 
 - [Home](Home)
 - **Guia de Instalação e execução**
-  - [Instalação](installation)
+  - [Instalação Bruta](installation)
+  - [Instalação Recomendada](simple-installation)
 - **Guia de Uso**
   - [Visão Geral](overview)
   - [Interface de Compras](compras-interface)
