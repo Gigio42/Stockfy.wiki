@@ -1,9 +1,8 @@
 # Índice
 
 - [Home](Home)
-- **Guia de Instalação e Configuração**
+- **Guia de Instalação e execução**
   - [Instalação](installation)
-  - [Configuração do Ambiente](environment-setup)
 - **Guia de Uso**
   - [Visão Geral](overview)
   - [Interface de Compras](compras-interface)
