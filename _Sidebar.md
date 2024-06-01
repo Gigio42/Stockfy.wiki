@@ -13,7 +13,7 @@
   - [Produção (TODO)](producao-interface)
 - **Documentação Técnica**
   - [Estrutura do Projeto](project-structure)
-  - [Dependências](dependencies)
+  - [Dependências](https://github.com/Gigio42/PiSegundoSem/network/dependencies)
   - [Variáveis de Ambiente](environment-variables)
   - [Scripts NPM](npm-scripts)
 - **Workflows**
