@@ -5,12 +5,12 @@
   - [Instalação Bruta](installation)
   - [Instalação Recomendada](simple-installation)
 - **Guia de Uso**
-  - [Visão Geral](overview)
-  - [Interface de Compras](compras-interface)
-  - [Interface de Recebimento](recebimento-interface)
-  - [Controle de Produção](controle-producao-interface)
-  - [Administração (ADM)](adm-interface)
-  - [Produção](producao-interface)
+  - [Visão Geral (TODO)](overview)
+  - [Interface de Compras (TODO)](compras-interface)
+  - [Interface de Recebimento (TODO)](recebimento-interface)
+  - [Controle de Produção (TODO)](controle-producao-interface)
+  - [Administração (ADM) (TODO)](adm-interface)
+  - [Produção (TODO)](producao-interface)
 - **Documentação Técnica**
   - [Estrutura do Projeto](project-structure)
   - [Dependências](dependencies)
