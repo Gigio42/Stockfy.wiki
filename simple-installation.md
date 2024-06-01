@@ -15,8 +15,13 @@ npm install
 
 #### Inicie o Servidor
 
+Em ambiente Windows:
 ```bash
 npm start
+```
+Em ambiente Linux:
+```bash
+npm startUnix
 ```
 
 O servidor será iniciado e estará pronto para uso em [http://localhost:3000](http://localhost:3000).
