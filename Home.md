@@ -6,7 +6,9 @@
 
 ## Visão Geral
 
-O **Sistema de Gestão de Embalagens de Papelão** foi desenvolvido para otimizar e gerenciar o ciclo completo de produção de embalagens de papelão, desde a aquisição de chapas até a produção final.
+O **Sistema de Gerenciamento de Estoque** é um projeto desenvolvido como parte do segundo semestre do curso, com o objetivo de atender às necessidades específicas de uma indústria de fabricação de embalagens. O projeto visa aumentar a eficiência da indústria por meio de um sistema independente, capaz de integrar-se com outros sistemas existentes na empresa, capaz de aumentar a performance e fornecer soluções de rastreio de materiais sem houver conflitos com outros sistemas.
+
+Este sistema foi projetado para otimizar e gerenciar o ciclo completo da fabricação, desde a aquisição de chapas até a produção final, proporcionando uma solução eficiente e escalável para os desafios enfrentados pela indústria.
 
 ---
 
@@ -22,7 +24,6 @@ O **Sistema de Gestão de Embalagens de Papelão** foi desenvolvido para otimiza
 
 ### Controle de Produção
 - **Reserva de chapas** para itens específicos.
-- **Gerenciamento de produção** com alocação de itens em máquinas.
 
 ### Administração (ADM)
 - **Gestão de itens** e **alocação** em máquinas específicas.
@@ -38,5 +39,4 @@ O **Sistema de Gestão de Embalagens de Papelão** foi desenvolvido para otimiza
 - **Backend**: Node.js, Fastify, Prisma
 - **Frontend**: HTML, CSS, JavaScript
 - **Banco de Dados**: SQLite
-
 ---
