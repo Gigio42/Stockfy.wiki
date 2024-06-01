@@ -1,12 +1,8 @@
 # Sistema de Gerenciamento de Estoque
 
-Bem-vindo à wiki do projeto **Sistema de Gestão de Embalagens de Papelão**. Este projeto foi desenvolvido como parte de um projeto de faculdade em colaboração com uma empresa que fabrica e vende embalagens de papelão.
+Projeto integrador do segundo semestre para atender as necessidades de uma indústria de comércio de embalagens.
 
-## Visão Geral
-
-Este sistema possui várias interfaces para gerenciar o ciclo de produção das embalagens de papelão, desde a compra de chapas até a produção final.
-
-## Interfaces Principais
+## Interfaces
 
 - **Interface de Compras**: Recebe PDFs ou permite a inserção manual de dados para adicionar chapas ao banco de dados.
 - **Interface de Recebimento**: Recebe e processa PDFs e XMLs para verificar as chapas recebidas.
