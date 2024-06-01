@@ -35,7 +35,11 @@ Este comando executará as migrações do Prisma para criar e atualizar o banco 
 #### Inicie o Servidor
 
 Após configurar o banco de dados e iniciar o servidor, você pode iniciar o servidor executando o seguinte comando:
-
+em ambientes windows:
+```bash
+npm start
+```
+em ambientes Linux:
 ```bash
 npm start
 ```
