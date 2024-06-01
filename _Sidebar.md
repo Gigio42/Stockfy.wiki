@@ -1,7 +1,7 @@
 # Índice
 
 - [Home](Home)
-- **Guia de Instalação**
+- **Guia de Instalação e Configuração**
   - [Instalação](installation)
   - [Configuração do Ambiente](environment-setup)
 - **Guia de Uso**
@@ -16,9 +16,9 @@
   - [Dependências](dependencies)
   - [Variáveis de Ambiente](environment-variables)
   - [Scripts NPM](npm-scripts)
-- **Contribuindo**
-  - [Guia de Contribuição](contributing)
-  - [Estilo de Código](code-style)
+- **Workflows**
+  - [Marvin](marvin)
+  - [Tester](tester)
 - **Outros**
   - [FAQ](faq)
   - [Solução de Problemas](troubleshooting)
