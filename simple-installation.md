@@ -28,9 +28,6 @@ O servidor será iniciado e estará pronto para uso em [http://localhost:3000](h
 
 #### Rodar o Cliente
 
-Após iniciar o servidor, você pode executar o cliente usando um servidor de páginas estáticas, como o `five server`. Certifique-se de instalar o `five server` globalmente, se ainda não o tiver feito:
-
-```bash
-npm install -g five-server
+Após iniciar o servidor, é possível rodar as páginas por meio de uma extensão ou pacote que permita hospedar sites estáticos, com elas é só navegar pelo Client e entrar nas páginas executando os arquivos html.
 ```
 
