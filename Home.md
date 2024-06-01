@@ -1,20 +1,42 @@
 # Sistema de Gerenciamento de Estoque
 
-Projeto integrador do segundo semestre para atender as necessidades de uma indústria de comércio de embalagens.
+![LandingImage](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.nogentech.org%2Fwp-content%2Fuploads%2F2021%2F09%2FInventoryManagement_Hero%403x.png&f=1&nofb=1&ipt=d8d487bd6ad7f31824accd6c3a8a144809b4f2fcc905e5ad1fb5669d6c5914aa&ipo=images) 
 
-## Interfaces
+---
 
-- **Interface de Compras**: Recebe PDFs ou permite a inserção manual de dados para adicionar chapas ao banco de dados.
-- **Interface de Recebimento**: Recebe e processa PDFs e XMLs para verificar as chapas recebidas.
-- **Controle de Produção**: Reserva chapas para itens específicos.
-- **Administração (ADM)**: Aloca itens para máquinas específicas.
-- **Produção**: Gerencia as etapas de produção dos itens em cada máquina.
+## Visão Geral
 
-## Documentação
+O **Sistema de Gestão de Embalagens de Papelão** foi desenvolvido para otimizar e gerenciar o ciclo completo de produção de embalagens de papelão, desde a aquisição de chapas até a produção final.
 
-- [Instalação](installation)
-- [Uso](usage)
-- [Contribuindo](contributing)
-- [Perguntas Frequentes (FAQ)](faq)
-- [Solução de Problemas](troubleshooting)
-- [Registro de Alterações (Changelog)](changelog)
+---
+
+## Funcionalidades Principais
+
+### Interface de Compras
+- **Inserção de chapas** via PDF ou manualmente.
+- **Banco de dados** atualizado com novas chapas.
+
+### Interface de Recebimento
+- **Verificação** de chapas recebidas via PDF ou XML.
+- **Atualização** do banco de dados com status de recebimento.
+
+### Controle de Produção
+- **Reserva de chapas** para itens específicos.
+- **Gerenciamento de produção** com alocação de itens em máquinas.
+
+### Administração (ADM)
+- **Gestão de itens** e **alocação** em máquinas específicas.
+
+### Produção
+- **Execução de etapas** de produção em cada máquina.
+- **Monitoramento** do progresso de produção.
+
+---
+
+## Tecnologias Utilizadas
+
+- **Backend**: Node.js, Fastify, Prisma
+- **Frontend**: HTML, CSS, JavaScript
+- **Banco de Dados**: SQLite
+
+---
